@@ -1,4 +1,11 @@
 # Tables:
+Note: $id stands for the id of the person
+### allpersons
+Shows information for all people, used to determine id and for a search engine i will make later.
+Information:
+id - Id which links the person to the tables created for him
+name - Name of the person
+
 ### data_$id
 Shows data of person, this should be only one row. Do want to make this into one table with lots of rows.
 Information:
